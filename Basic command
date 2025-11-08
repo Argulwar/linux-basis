@@ -1,0 +1,12 @@
+To Connect the ec2 instnace from command promt used below command :
+ssh -i file.pem ubuntu@publicip
+
+To copy the file from own laptop to ec2 instnace :
+scp -i file.pem file_name_tobe_copy ubuntu@publicip:location_wheretopaste
+
+Different command for daily used in linux :
+vim  -- to create and open the file
+touch -- to create the file
+mkdir  -- create the directory
+rm -rf  -- delete the file
+./     --- to run the shell file
